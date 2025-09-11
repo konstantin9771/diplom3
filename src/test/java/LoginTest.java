@@ -3,12 +3,12 @@ import org.junit.After;
 import org.junit.Before;
 import org.junit.Test;
 import utils.UserApiClient;
-import Browser.BaseTest;
+import browser.BaseTest;
 import utils.User;
-import PageObject.MainPage;
-import PageObject.LoginPage;
-import PageObject.RegisterPage;
-import PageObject.ForgotPasswordPage;
+import pageobject.MainPage;
+import pageobject.LoginPage;
+import pageobject.RegisterPage;
+import pageobject.ForgotPasswordPage;
 import utils.TestDataGenerator;
 import static org.junit.Assert.*;
 /**

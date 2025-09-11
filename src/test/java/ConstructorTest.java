@@ -1,7 +1,7 @@
 import io.qameta.allure.*;
 import org.junit.Test;
-import Browser.BaseTest;
-import PageObject.MainPage;
+import browser.BaseTest;
+import pageobject.MainPage;
 import static org.junit.Assert.*;
 /**
  * Тесты функциональности раздела "Конструктор"

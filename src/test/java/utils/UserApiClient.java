@@ -2,7 +2,7 @@ package utils;
 
 import io.restassured.RestAssured;
 import io.restassured.response.Response;
-
+import io.qameta.allure.Step;
 import static io.restassured.RestAssured.given;
 
 /**
@@ -22,6 +22,7 @@ public class UserApiClient {
     /**
      * Создает пользователя через API
      */
+    @Step("Создание пользователя через API")
     public static String createUser(User user) {
         Response response = given()
                 .header("Content-Type", "application/json")
@@ -38,6 +39,7 @@ public class UserApiClient {
     /**
      * Удаляет пользователя через API
      */
+    @Step("Удаление пользователя через API")
     public static boolean deleteUser(String accessToken) {
         if (accessToken == null) {
             return false;
@@ -54,6 +56,7 @@ public class UserApiClient {
     /**
      * Выполняет вход пользователя через API
      */
+    @Step("Выполнение входа пользователя через API")
     public static String loginUser(String email, String password) {
         User loginData = new User(email, password, null);
 

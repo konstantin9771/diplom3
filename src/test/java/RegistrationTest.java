@@ -2,9 +2,9 @@ import io.qameta.allure.*;
 import org.junit.After;
 import org.junit.Test;
 import utils.UserApiClient;
-import Browser.BaseTest;
-import PageObject.MainPage;
-import PageObject.RegisterPage;
+import browser.BaseTest;
+import pageobject.MainPage;
+import pageobject.RegisterPage;
 import utils.TestDataGenerator;
 import static org.junit.Assert.*;
 
